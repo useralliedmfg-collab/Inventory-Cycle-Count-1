@@ -119,7 +119,7 @@
         <div class="w-full flex justify-center items-center mb-1 relative">
     <img src="https://www.alliedmfg.co.th/wp-content/uploads/2026/07/AMS-LOGO-V1.png" alt="AMS Logo" class="h-10 object-contain">    
 </div>
-        <h1 class="text-lg font-semibold text-blue-900 tracking-wide">Inventory Cycle Count-1</h1>
+        <h1 class="text-lg font-semibold text-blue-900 tracking-wide">Inventory Cycle Count  FGD-FGE-FGF-EFG-FFG-KFG</h1>
     </div>
 
     <main class="w-full max-w-md flex-1 bg-white shadow-md flex flex-col relative overflow-hidden">
@@ -132,38 +132,77 @@
             
             <div>
                 <label class="block text-sm font-medium text-gray-600 mb-1">โซนตรวจนับ (Zone)</label>
-                <select id="zone-select" onchange="updateLocations()" class="w-full border border-gray-300 rounded-lg p-3 text-lg bg-gray-50 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none">
-                    <option value="" disabled selected>-- เลือกโซนตรวจนับ --</option>
-                    <option value="ZONE_A">Zone A</option>
-                    <option value="ZONE_B">Zone B</option>
-                    <option value="ZONE_C">Zone C</option>
-                    <option value="ZONE_D">Zone D</option>
-                </select>
+                <select id="zone-select"
+    onchange="updateLocations()"
+    class="w-full border border-gray-300 rounded-lg p-3 text-lg bg-gray-50 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none">
+
+    <option value="" disabled selected>-- เลือกโซนตรวจนับ --</option>
+    <option value="FGA">FGA</option>
+    <option value="FGB">FGB</option>
+    <option value="FGC">FGC</option>
+
+</select>
             </div>
+<div>
+    <label class="block text-sm font-medium text-gray-600 mb-1">
+        พื้นที่ปฏิบัติงาน (Location)
+    </label>
 
-            <div>
-                <label class="block text-sm font-medium text-gray-600 mb-1">พื้นที่ปฏิบัติงาน (Location)</label>
-                <select id="location-select" class="w-full border border-gray-300 rounded-lg p-3 text-lg bg-gray-50 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" disabled>
-                    <option value="" disabled selected>-- กรุณาเลือกโซนก่อน --</option>
-                </select>
-            </div>
+    <select
+        id="location-select"
+        class="w-full border border-gray-300 rounded-lg p-3 text-lg bg-gray-50 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none"
+    >
+        <option value="" disabled selected>
+            -- กรุณาเลือกโซนก่อน --
+        </option>
+    </select>
+</div>
+           
+    <label class="block text-sm font-medium text-gray-600 mb-1">
+    ชื่อผู้รับผิดชอบ (Responsible Person)
+</label>
 
-            <div>
-                <label class="block text-sm font-medium text-gray-600 mb-1">ชื่อผู้รับผิดชอบ (Responsible Person)</label>
-                <input type="text" id="responsible-name" placeholder="ระบุชื่อผู้ตรวจ" enterkeyhint="done" onkeydown="if(event.key === 'Enter') { event.preventDefault(); goToScanner(); }" class="w-full border border-gray-300 rounded-lg p-3 text-lg bg-gray-50 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none">
-            </div>
+<input
+    type="text"
+    id="responsible-name"
+    placeholder="ระบุชื่อผู้ตรวจ"
+    enterkeyhint="done"
+    onkeydown="if(event.key === 'Enter') { event.preventDefault(); goToScanner(); }"
+    class="w-full border border-gray-300 rounded-lg p-3 text-lg bg-gray-50 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none"
+>
 
-            <div class="flex-1"></div>
+<div class="flex-1"></div>
 
-            <button onclick="goToScanner()" class="w-full bg-blue-600 text-white font-semibold rounded-xl p-4 text-xl shadow-lg active:bg-blue-700 transition-colors flex justify-center items-center gap-2">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
-                </svg>
-                เริ่มเปิดกล้องสแกน
-            </button>
-        </div>
+<button
+    onclick="goToScanner()"
+    class="w-full bg-blue-600 text-white font-semibold rounded-xl p-4 text-xl shadow-lg active:bg-blue-700 transition-colors flex justify-center items-center gap-2"
+>
+    <svg xmlns="http://www.w3.org/2000/svg"
+        class="h-6 w-6"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor">
 
+        <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"
+        />
+
+        <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"
+        />
+    </svg>
+
+    เริ่มเปิดกล้องสแกน
+</button>
+
+</div> <!-- ✅ ปิด view-setup ตรงนี้ -->
+        
         <!-- VIEW 2: SCANNER -->
         <div id="view-scanner" class="hidden p-4 flex flex-col flex-1 h-full bg-gray-900 relative z-10">
             <div class="text-center mb-4">
@@ -204,21 +243,43 @@
                 <button onclick="switchCamera()" id="btn-switch-cam" class="bg-gray-700 text-white font-medium rounded-lg p-3 active:bg-gray-600 transition-colors flex justify-center items-center gap-1 hidden">
                     🔄 <span>สลับ</span>
                 </button>
-            </div>
+            </div>    
         </div>
 
         <!-- VIEW 3: INPUT COUNT -->
         <div id="view-input" class="hidden p-6 flex flex-col flex-1 h-full relative z-10">
             <div class="bg-blue-50 border border-blue-100 rounded-xl p-5 mb-6 text-center shadow-sm">
-                <p class="text-sm text-blue-600 font-medium mb-1">LOT NUMBER</p>
-                <h2 id="display-lot" class="text-3xl font-bold text-gray-900 break-all">WO-000000</h2>
-                <p class="text-xs text-gray-500 mt-2">Part: <span id="display-part"></span></p>
-                
-                <div id="rc-unit-display" class="hidden mt-3">
-                    <p class="text-sm text-blue-600 font-medium">UNIT</p>
-                    <p id="display-unit" class="text-2xl font-bold text-gray-900">-</p>
-                </div>
-            </div>
+
+    <p class="text-sm text-blue-600 font-medium mb-1">
+        LOT NUMBER
+    </p>
+
+    <h2 id="display-lot"
+        class="text-3xl font-bold text-gray-900 break-all">
+        WO-000000
+    </h2>
+
+    <p class="text-xs text-gray-500 mt-2">
+        Part: <span id="display-part"></span>
+    </p>
+
+    <!-- ==========================================
+         RC UNIT
+         ========================================== -->
+    <div id="rc-unit-display" class="hidden mt-3">
+
+        <p class="text-sm text-blue-600 font-medium">
+            UNIT
+        </p>
+
+        <p id="display-unit"
+           class="text-2xl font-bold text-gray-900">
+            -
+        </p>
+
+    </div>
+
+</div>
 
             <div id="unit2-container" class="hidden mb-6">
                 <label class="block text-center text-lg font-semibold text-gray-700 mb-3">Unit2</label>
@@ -263,7 +324,165 @@
 
     <script>
         // GOOGLE APPS SCRIPT WEB APP URL (ใส่ URL ตรงนี้โดยไม่ต้องรอกดเชื่อมต่อ)
-        let WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyTRiJ6CYXmfNFp3Qk6f9AHSbtT4Z2BXC56t7GgqzQjsNDO8CM-0ZZz-Abz2ZdDTS-jFg/exec';
+        let WEB_APP_URL = localStorage.getItem('ams_script_url') || 'https://script.google.com/macros/s/AKfycbyTRiJ6CYXmfNFp3Qk6f9AHSbtT4Z2BXC56t7GgqzQjsNDO8CM-0ZZz-Abz2ZdDTS-jFg/exec';
+        
+
+// ==========================================
+// AMS - OPEN EXTERNAL BROWSER
+// Android: Auto open Google Chrome
+// iOS: Open Safari by user tap
+// ไม่แก้ไขระบบ Scanner เดิม
+// ==========================================
+
+function openExternalBrowser() {
+    const ua = navigator.userAgent || '';
+
+    const isAndroid = /Android/i.test(ua);
+    const isIOS = /iPhone|iPad|iPod/i.test(ua);
+
+    const isInAppBrowser =
+        /Line\/|LINE|FBAN|FBAV|Instagram|MicroMessenger|WebView/i.test(ua);
+
+    if (!isInAppBrowser) return;
+
+    const currentUrl = window.location.href;
+
+    // ======================================
+    // ANDROID - OPEN GOOGLE CHROME
+    // ======================================
+    if (isAndroid) {
+        const chromeIntent =
+            'intent://' +
+            currentUrl.replace(/^https?:\/\//, '') +
+            '#Intent;' +
+            'scheme=https;' +
+            'package=com.android.chrome;' +
+            'S.browser_fallback_url=' +
+            encodeURIComponent(currentUrl) +
+            ';end';
+
+        // พยายามเปิด Chrome อัตโนมัติ
+        window.location.replace(chromeIntent);
+        return;
+    }
+
+    // ======================================
+    // IOS - SHOW OPEN SAFARI BUTTON
+    // ======================================
+    if (isIOS) {
+
+        const oldPopup = document.getElementById(
+            'ams-browser-popup'
+        );
+
+        if (oldPopup) return;
+
+        const popup = document.createElement('div');
+
+        popup.id = 'ams-browser-popup';
+
+        popup.style.cssText = `
+            position: fixed;
+            inset: 0;
+            z-index: 999999;
+            background: rgba(15, 23, 42, 0.88);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            font-family: Prompt, sans-serif;
+        `;
+
+        popup.innerHTML = `
+            <div style="
+                width:100%;
+                max-width:360px;
+                background:white;
+                border-radius:20px;
+                padding:28px 22px;
+                text-align:center;
+                box-shadow:0 20px 60px rgba(0,0,0,.3);
+            ">
+
+                <div style="font-size:48px;margin-bottom:12px;">
+                    🌐
+                </div>
+
+                <h2 style="
+                    font-size:21px;
+                    font-weight:600;
+                    color:#1e3a8a;
+                    margin-bottom:10px;
+                ">
+                    เปิดผ่าน Safari
+                </h2>
+
+                <p style="
+                    color:#64748b;
+                    font-size:14px;
+                    line-height:1.7;
+                    margin-bottom:22px;
+                ">
+                    เพื่อให้ระบบสามารถใช้งานกล้องสแกน QR Code
+                    และ Barcode ได้อย่างสมบูรณ์
+                    กรุณาเปิดระบบผ่าน Safari
+                </p>
+
+                <button id="ams-open-safari" style="
+                    width:100%;
+                    background:#2563eb;
+                    color:white;
+                    border:0;
+                    border-radius:12px;
+                    padding:15px;
+                    font-size:17px;
+                    font-weight:600;
+                    cursor:pointer;
+                ">
+                    เปิด Safari
+                </button>
+
+                <p style="
+                    font-size:12px;
+                    color:#94a3b8;
+                    margin-top:15px;
+                ">
+                    หากไม่สามารถเปิดได้ กรุณาเลือก
+                    เปิดใน Safari จากเมนูของ LINE
+                </p>
+
+            </div>
+        `;
+
+        document.body.appendChild(popup);
+
+        document.getElementById(
+            'ams-open-safari'
+        ).addEventListener('click', function() {
+
+            const safariUrl =
+                currentUrl.replace(
+                    /^https:\/\//i,
+                    'x-safari-https://'
+                );
+
+            window.location.href = safariUrl;
+
+        });
+    }
+}
+
+// ==========================================
+// CHECK IN-APP BROWSER
+// ==========================================
+window.addEventListener('load', function() {
+
+    setTimeout(function() {
+        openExternalBrowser();
+    }, 700);
+
+});
+
 
 // ==========================================
 // PART MASTER CACHE
@@ -311,7 +530,7 @@ function findPartUnit(partNumber) {
 const PART_MASTER_CACHE_KEY = 'ams_part_master';
 const PART_MASTER_CACHE_TIME_KEY = 'ams_part_master_time';
 
-// Cache อายุ 5 นาที
+// Cache อายุ 1 ชั่วโมง
 const PART_MASTER_CACHE_DURATION = 5 * 60 * 1000;
 
 try {
@@ -419,15 +638,50 @@ localStorage.setItem(
         );
     }
 }
-        const MOCK_ZONES = {
-            "ZONE_A": ["A1-1", "A1-2", "A1-3"],
-            "ZONE_B": ["B1-1", "B1-2", "B1-3"],
-            "ZONE_C": ["C1-1", "C1-2", "C1-3"],
-            "ZONE_D": ["D1-1", "D1-2", "D1-3", "D1-4"]
-        };
+        
+       const MOCK_ZONES = {
+    "FGA": [
+        "FGA-1",
+        "FGA-2",
+        "FGA-3"
+    ],
 
-        let currentSession = { zone: "", location: "", responsiblePerson: "" };
-        let currentScanData = { partNumber: "", qrQty: "", unit: "", lotNumber: "", serialNumber: "", unit2: "" };
+    "FGB": [
+        "FGB-1", "FGB-1-2", "FGB-1-3", "FGB-1-4",
+        "FGB-1-5", "FGB-1-6", "FGB-1-7", "FGB-1-8", "FGB-1-9",
+
+        "FGB-2", "FGB-2-2", "FGB-2-3", "FGB-2-4",
+        "FGB-2-5", "FGB-2-6", "FGB-2-7", "FGB-2-8", "FGB-2-9",
+
+        "FGB-3", "FGB-3-2", "FGB-3-3", "FGB-3-4",
+        "FGB-3-5", "FGB-3-6", "FGB-3-7", "FGB-3-8", "FGB-3-9"
+    ],
+
+    "FGC": [
+        "FGC-1", "FGC-1-2", "FGC-1-3", "FGC-1-4",
+        "FGC-1-5", "FGC-1-6", "FGC-1-7", "FGC-1-8", "FGC-1-9",
+
+        "FGC-2", "FGC-2-2", "FGC-2-3", "FGC-2-4",
+        "FGC-2-5", "FGC-2-6", "FGC-2-7", "FGC-2-8", "FGC-2-9",
+
+        "FGC-3", "FGC-3-2", "FGC-3-4", "FGC-3-5",
+        "FGC-3-6", "FGC-3-7", "FGC-3-8", "FGC-3-9"
+    ]
+};
+        
+        let currentSession = {
+    zone: "",
+    location: "",
+    responsiblePerson: ""
+};
+        let currentScanData = { 
+    partNumber: "", 
+    qrQty: "", 
+    unit: "", 
+    lotNumber: "", 
+    serialNumber: "", 
+    unit2: ""
+};
 
         window.addEventListener('DOMContentLoaded', () => {
     // โหลด Part Master ล่วงหน้า
@@ -470,61 +724,149 @@ localStorage.setItem(
             }
         }
 
-        function updateLocations() {
-            const zoneSelect = document.getElementById('zone-select');
-            const locationSelect = document.getElementById('location-select');
-            const selectedZone = zoneSelect.value;
-            locationSelect.innerHTML = '<option value="" disabled selected>-- เลือกพื้นที่ปฏิบัติงาน --</option>';
-            if (selectedZone && MOCK_ZONES[selectedZone]) {
-                MOCK_ZONES[selectedZone].forEach(loc => {
-                    const option = document.createElement('option');
-                    option.value = loc;
-                    option.textContent = loc;
-                    locationSelect.appendChild(option);
-                });
-                locationSelect.disabled = false;
-            } else {
-                locationSelect.disabled = true;
-            }
-        }
+function updateLocations() {
 
+    const zoneSelect = document.getElementById('zone-select');
+    const locationSelect = document.getElementById('location-select');
+
+    const selectedZone = zoneSelect.value;
+
+    // ==========================================
+    // RESET LOCATION
+    // ==========================================
+    locationSelect.innerHTML = '';
+
+    // ==========================================
+    // ยังไม่ได้เลือก Zone
+    // ==========================================
+    if (!selectedZone || !MOCK_ZONES[selectedZone]) {
+
+        const option = document.createElement('option');
+
+        option.value = '';
+        option.textContent = '-- กรุณาเลือกโซนก่อน --';
+        option.disabled = true;
+        option.selected = true;
+
+        locationSelect.appendChild(option);
+
+        locationSelect.disabled = true;
+
+        return;
+    }
+
+    // ==========================================
+    // DEFAULT OPTION
+    // ==========================================
+    const defaultOption = document.createElement('option');
+
+    defaultOption.value = '';
+    defaultOption.textContent = '-- เลือกพื้นที่ปฏิบัติงาน --';
+    defaultOption.disabled = true;
+    defaultOption.selected = true;
+
+    locationSelect.appendChild(defaultOption);
+
+    // ==========================================
+    // ADD LOCATION
+    // ==========================================
+    MOCK_ZONES[selectedZone].forEach(function(location) {
+
+        const option = document.createElement('option');
+
+        option.value = location;
+        option.textContent = location;
+
+        locationSelect.appendChild(option);
+
+    });
+
+    // ==========================================
+    // ENABLE LOCATION
+    // ==========================================
+    locationSelect.disabled = false;
+}
+        
         function showView(viewId) {
-            document.getElementById('view-setup').classList.add('hidden');
-            document.getElementById('view-scanner').classList.add('hidden');
-            document.getElementById('view-input').classList.add('hidden');
-            document.getElementById(viewId).classList.remove('hidden');
-            document.getElementById(viewId).classList.add('flex');
-        }
+
+    const views = [
+        'view-setup',
+        'view-scanner',
+        'view-input'
+    ];
+
+    views.forEach(id => {
+
+        const el = document.getElementById(id);
+
+        if (!el) return;
+
+        // ซ่อนทุกหน้า
+        el.classList.add('hidden');
+
+        // เอา flex ออกด้วย
+        el.classList.remove('flex');
+    });
+
+    // แสดงเฉพาะหน้าที่ต้องการ
+    const target = document.getElementById(viewId);
+
+    if (target) {
+
+        target.classList.remove('hidden');
+        target.classList.add('flex');
+
+    }
+}
 
         async function goToScanner() {
-            if (!WEB_APP_URL || WEB_APP_URL.includes('YOUR_')) {
-                openSettingsModal(true);
-                return;
-            }
 
-    // ==========================================
-    // LOAD PART MASTER ก่อนเริ่มสแกน
-    // ==========================================
+    if (!WEB_APP_URL || WEB_APP_URL.includes('YOUR_')) {
+        openSettingsModal(true);
+        return;
+    }
+
     if (!partMasterLoaded) {
         await loadPartMaster();
     }
 
-            const zone = document.getElementById('zone-select').value;
-            const loc = document.getElementById('location-select').value;
-            const resp = document.getElementById('responsible-name').value.trim();
+    const zone = document.getElementById('zone-select').value;
+    const loc = document.getElementById('location-select').value;
+    const resp = document.getElementById('responsible-name').value.trim();
 
-            if (!zone || !loc || !resp) {
-                Swal.fire({ icon: 'warning', title: 'ข้อมูลไม่ครบถ้วน', text: 'กรุณากรอกข้อมูลผู้ตรวจนับให้ครบถ้วนก่อนเริ่มสแกน', confirmButtonColor: '#3085d6' });
-                return;
-            }
+    if (!zone || !loc || !resp) {
+        Swal.fire({
+            icon: 'warning',
+            title: 'ข้อมูลไม่ครบถ้วน',
+            text: 'กรุณากรอกข้อมูลผู้ตรวจนับให้ครบถ้วนก่อนเริ่มสแกน',
+            confirmButtonColor: '#3085d6'
+        });
+        return;
+    }
 
-            currentSession.zone = zone;
-            currentSession.location = loc;
-            currentSession.responsiblePerson = resp;
+    currentSession.zone = zone;
+    currentSession.location = loc;
+    currentSession.responsiblePerson = resp;
 
-            showView('view-scanner');
-            setTimeout(() => { initScanner(); }, 150);
-        }
+    // ==========================================
+    // ซ่อนหน้า Setup
+    // ==========================================
+    document.getElementById('view-setup').classList.add('hidden');
+    document.getElementById('view-setup').classList.remove('flex');
+
+    // ==========================================
+    // แสดง Scanner
+    // ==========================================
+    document.getElementById('view-scanner').classList.remove('hidden');
+    document.getElementById('view-scanner').classList.add('flex');
+
+    // ==========================================
+    // เปิดกล้อง
+    // ==========================================
+    setTimeout(() => {
+        initScanner();
+    }, 150);
+}
 
         // ==========================================
 // ZXING CAMERA SCANNER
@@ -542,7 +884,14 @@ let currentCameraIndex = 0;
 let selectedDeviceId = null;
 let currentVideoTrack = null;
 let torchEnabled = false;
+let torchBusy = false;
 let scanLocked = false;
+
+        // ป้องกันการอ่าน QR เดิมซ้ำ
+let lastScannedText = '';
+let lastScannedTime = 0;
+
+const DUPLICATE_SCAN_INTERVAL = 3000;
 
 
 // ==========================================
@@ -699,7 +1048,103 @@ switchButton.classList.remove("hidden");
     }
 }
 
+        
+// ==========================================
+// ENHANCED QR SCAN
+// อ่านภาพสำรองเมื่อ ZXing อ่านไม่สำเร็จ
+// ==========================================
 
+function decodeEnhancedFrame(video) {
+
+    if (!video || !video.videoWidth || !video.videoHeight) {
+        return null;
+    }
+
+    try {
+
+        const canvas = document.createElement("canvas");
+
+        canvas.width = video.videoWidth;
+        canvas.height = video.videoHeight;
+
+        const ctx = canvas.getContext("2d", {
+            willReadFrequently: true
+        });
+
+        if (!ctx) return null;
+
+        ctx.drawImage(video, 0, 0);
+
+        const original = ctx.getImageData(
+            0, 0, canvas.width, canvas.height
+        );
+
+        // สร้างภาพกลับสี
+        const inverted = ctx.createImageData(
+            canvas.width,
+            canvas.height
+        );
+
+        for (let i = 0; i < original.data.length; i += 4) {
+
+            inverted.data[i] = 255 - original.data[i];
+            inverted.data[i + 1] = 255 - original.data[i + 1];
+            inverted.data[i + 2] = 255 - original.data[i + 2];
+            inverted.data[i + 3] = original.data[i + 3];
+        }
+
+        // ทดลองอ่านภาพปกติก่อน แล้วจึงอ่านภาพกลับสี
+        const attempts = [
+            original.data,
+            inverted.data
+        ];
+
+        for (const pixels of attempts) {
+
+            const source = new ZXing.RGBLuminanceSource(
+                pixels,
+                canvas.width,
+                canvas.height
+            );
+
+            const bitmap = new ZXing.BinaryBitmap(
+                new ZXing.HybridBinarizer(source)
+            );
+
+            const reader = new ZXing.MultiFormatReader();
+
+            const hints = new Map();
+
+            hints.set(
+                ZXing.DecodeHintType.TRY_HARDER,
+                true
+            );
+
+            hints.set(
+                ZXing.DecodeHintType.POSSIBLE_FORMATS,
+                [ZXing.BarcodeFormat.QR_CODE]
+            );
+
+            reader.setHints(hints);
+
+            try {
+                const result = reader.decode(bitmap);
+
+                if (result) return result;
+
+            } catch (error) {
+                // ทดลองภาพรูปแบบถัดไป
+            }
+        }
+
+    } catch (error) {
+        console.log("ENHANCED QR ERROR:", error);
+    }
+
+    return null;
+}
+
+        
 // ==========================================
 // START ZXING CAMERA
 // ==========================================
@@ -727,19 +1172,16 @@ async function startZXingCamera() {
         },
 
         width: {
-            ideal: 1920,
-            min: 1280
-        },
+    ideal: 1280
+},
 
-        height: {
-            ideal: 1080,
-            min: 720
-        },
+height: {
+    ideal: 720
+},
 
-        frameRate: {
-            ideal: 30,
-            min: 15
-        }
+frameRate: {
+    ideal: 30
+}
     }
 };
 
@@ -753,39 +1195,36 @@ async function startZXingCamera() {
                     error
                 ) => {
 
-                    // ยังอ่านไม่ได้
-                    if (
-                        !result ||
-                        scanLocked
-                    ) {
-                        return;
-                    }
+                 
+if (scanLocked) return;
 
+let finalResult = result;
 
-                    // ==================================
-                    // LOCK ทันทีเมื่ออ่านได้
-                    // ==================================
-                    scanLocked = true;
+// ถ้าอ่านภาพปกติไม่ได้ ให้ลองปรับภาพ
+if (!finalResult) {
 
+    const now = performance.now();
 
-                    const text =
-                        result.text;
+    if (
+        !window._enhancedScanTime ||
+        now - window._enhancedScanTime > 500
+    ) {
 
+        window._enhancedScanTime = now;
 
-                    console.log(
-                        "ZXING SUCCESS:",
-                        text
-                    );
+        finalResult = decodeEnhancedFrame(video);
+    }
+}
 
+if (!finalResult) return;
 
-                    // ปิดกล้องก่อน
-                    await stopZXingScanner();
+scanLocked = true;
 
+const text = finalResult.text;
 
-                    // ส่งเข้า process เดิม
-                    processScannedData(
-                        text
-                    );
+await stopZXingScanner();
+
+processScannedData(text);
                 }
             );
 
@@ -811,33 +1250,48 @@ async function startZXingCamera() {
                         error
                     ) => {
 
-                        if (
-                            !result ||
-                            scanLocked
-                        ) {
-                            return;
-                        }
+                       
+if (scanLocked) return;
 
+let finalResult = result;
 
-                        scanLocked = true;
+// ถ้าอ่านภาพปกติไม่ได้ ให้ลองปรับภาพ
+if (!finalResult) {
 
+    const now = performance.now();
 
-                        const text =
-                            result.text;
+    if (
+        !window._enhancedScanTime ||
+        now - window._enhancedScanTime > 1200
+    ) {
 
+        window._enhancedScanTime = now;
 
-                        console.log(
-                            "ZXING FALLBACK SUCCESS:",
-                            text
-                        );
+        finalResult = decodeEnhancedFrame(video);
+    }
+}
 
+if (!finalResult) return;
 
-                        await stopZXingScanner();
+const text = finalResult.text.trim();
+const now = Date.now();
 
+// ป้องกัน QR เดิมซ้ำภายใน 3 วินาที
+if (
+    text === lastScannedText &&
+    now - lastScannedTime < DUPLICATE_SCAN_INTERVAL
+) {
+    return;
+}
 
-                        processScannedData(
-                            text
-                        );
+lastScannedText = text;
+lastScannedTime = now;
+
+scanLocked = true;
+
+await stopZXingScanner();
+
+processScannedData(text);
                     }
                 );
 
@@ -978,48 +1432,51 @@ checkTorchSupport(
 // ไม่บังคับ focusDistance
 // เพื่อไม่ทำให้ QR ที่อยู่ไกลเบลอ
 // ==========================================
+// ==========================================
+// AUTO FOCUS - CAMERA DIAGNOSTIC
+// ==========================================
 async function applyAutoFocus(track) {
 
-    if (!track) {
-        return;
-    }
+    if (!track) return;
 
     try {
 
         const capabilities =
-            track.getCapabilities
-                ? track.getCapabilities()
-                : {};
+            track.getCapabilities();
 
-        // ==========================================
-        // CONTINUOUS AUTO FOCUS
-        // ==========================================
+        console.log(
+            "CAMERA FOCUS CAPABILITIES:",
+            capabilities.focusMode
+        );
+
         if (
             capabilities.focusMode &&
             capabilities.focusMode.includes("continuous")
         ) {
 
             await track.applyConstraints({
-
                 advanced: [
                     {
                         focusMode: "continuous"
                     }
                 ]
-
             });
 
             console.log(
-                "AUTO FOCUS: CONTINUOUS"
+                "CONTINUOUS AUTO FOCUS: ENABLED"
             );
 
         } else {
 
             console.log(
-                "AUTO FOCUS: Continuous not supported"
+                "CONTINUOUS AUTO FOCUS: NOT EXPOSED BY BROWSER"
             );
-
         }
+
+        console.log(
+            "CAMERA CURRENT SETTINGS:",
+            track.getSettings()
+        );
 
     } catch (error) {
 
@@ -1027,7 +1484,6 @@ async function applyAutoFocus(track) {
             "AUTO FOCUS ERROR:",
             error
         );
-
     }
 }
         
@@ -1228,14 +1684,9 @@ function stopAutoQRDetection() {
     autoZoomRunning = false;
 
     if (autoZoomAnimation) {
-
-        cancelAnimationFrame(
-            autoZoomAnimation
-        );
-
+        clearTimeout(autoZoomAnimation);
         autoZoomAnimation = null;
     }
-
 }
 
 // ==========================================
@@ -1360,10 +1811,8 @@ async function detectQRPosition() {
             HTMLMediaElement.HAVE_CURRENT_DATA
     ) {
 
-        autoZoomAnimation =
-            requestAnimationFrame(
-                detectQRPosition
-            );
+       autoZoomAnimation =
+    setTimeout(detectQRPosition, 500);
 
         return;
     }
@@ -1396,12 +1845,10 @@ async function detectQRPosition() {
         );
 
         // ==========================================
-        // AUTO ZOOM
-        // ==========================================
-        await adjustZoomToBarcode(
-            barcode.boundingBox,
-            video
-        );
+// AUTO ZOOM
+// ปิดชั่วคราวเพื่อทดสอบความนิ่งของภาพ
+// ==========================================
+// ไม่เรียก adjustZoomToBarcode()
     }
 
 } else {
@@ -1417,10 +1864,8 @@ async function detectQRPosition() {
     }
 
     // ตรวจซ้ำประมาณทุก frame
-    autoZoomAnimation =
-        requestAnimationFrame(
-            detectQRPosition
-        );
+   autoZoomAnimation =
+    setTimeout(detectQRPosition, 500);
 }
 
 // ==========================================
@@ -1722,76 +2167,45 @@ function checkTorchSupport(track) {
 // ==========================================
 async function toggleTorch() {
 
-    if (!currentVideoTrack) {
-        return;
-    }
+    if (!currentVideoTrack || torchBusy) return;
 
+    const button = document.getElementById("btn-torch");
 
     try {
 
         const capabilities =
             currentVideoTrack.getCapabilities();
 
+        if (!capabilities.torch) return;
 
-        if (
-            !capabilities.torch
-        ) {
+        torchBusy = true;
+        button.disabled = true;
 
-            Swal.fire({
+        const nextState = !torchEnabled;
 
-                icon: "info",
+        await currentVideoTrack.applyConstraints({
+            advanced: [
+                { torch: nextState }
+            ]
+        });
 
-                title: "ไม่รองรับ Flash",
+        torchEnabled = nextState;
 
-                text:
-                    "อุปกรณ์หรือเบราว์เซอร์นี้" +
-                    "ไม่รองรับการเปิดไฟแฟลชผ่านกล้อง",
-
-                confirmButtonText:
-                    "ตกลง"
-
-            });
-
-            return;
-        }
-
-
-        torchEnabled =
-            !torchEnabled;
-
-
-        await currentVideoTrack
-            .applyConstraints({
-
-                advanced: [
-                    {
-                        torch:
-                            torchEnabled
-                    }
-                ]
-
-            });
-
-
-        updateTorchButton(
-            torchEnabled
-        );
+        updateTorchButton(torchEnabled);
 
     } catch (error) {
 
-        console.error(
-            "TORCH ERROR:",
-            error
-        );
+        console.error("TORCH ERROR:", error);
 
-        torchEnabled = false;
+    } finally {
 
-        updateTorchButton(
-            false
-        );
+        torchBusy = false;
+
+        if (button) {
+            button.disabled = false;
+        }
     }
 }
-
 
 // ==========================================
 // TORCH BUTTON UI
@@ -1986,176 +2400,253 @@ async function stopScannerAndGoBack() {
 }
 
         async function processScannedData(text) {
+
     const parts = text.split(',').map(x => x.trim());
-console.log('========== RAW SCAN ==========');
-console.log('RAW TEXT:', JSON.stringify(text));
-console.log('PARTS:', parts);
-console.log('==============================');
+
+    console.log('========== RAW SCAN ==========');
+    console.log('RAW TEXT:', JSON.stringify(text));
+    console.log('PARTS:', parts);
+    console.log('==============================');
+
+
+    // ==========================================
+    // ตรวจสอบข้อมูล QR
+    // ==========================================
 
     if (parts.length < 4) {
+
         Swal.fire({
             icon: 'error',
             title: 'รูปแบบไม่ถูกต้อง',
             text: 'ข้อมูล QR / Barcode ไม่ถูกต้อง',
             confirmButtonText: 'สแกนใหม่'
         }).then(() => {
+
             scanLocked = false;
             initScanner();
+
         });
+
         return;
     }
+
+
+    // ==========================================
+    // FIND LOT NUMBER
+    // ==========================================
 
     let lotNumber = "";
     let qrType = "";
 
     for (let i = 0; i < parts.length; i++) {
-    const value = parts[i];
+
+        const value = parts[i];
 
         if (/^WO2([-_]|$)/i.test(value)) {
+
             lotNumber = value;
             qrType = "WO2";
             break;
+
         }
 
-        // CCO → ให้ถือเป็น WO
-    if (value.toUpperCase() === 'CCO') {
-        lotNumber = value;
-        qrType = "WO";
-        break;
-    }
-    // WO ปกติ
-if (/^WO([-_]|$)/i.test(value)) {
-    lotNumber = value;
-    qrType = "WO";
-    break;
-}
+        if (/^(WO|CCO)([-_]|$)/i.test(value)) {
+
+            lotNumber = value;
+            qrType = "WO";
+            break;
+
+        }
+
         if (/^RC([-_]|$)/i.test(value)) {
+
             lotNumber = value;
             qrType = "RC";
             break;
+
         }
+
     }
 
+
+    // ==========================================
+    // ไม่พบ LOT
+    // ==========================================
+
     if (!lotNumber) {
+
         Swal.fire({
             icon: 'warning',
-            title: 'ไม่พบ WO / WO2 / RC / CCO',
-text: 'ไม่พบหมายเลข WO, WO2, RC หรือ CCO ใน QR Code นี้',
+            title: 'ไม่พบ WO / WO2 / RC',
+            text: 'ไม่พบหมายเลข WO, WO2 หรือ RC ใน QR Code นี้',
             confirmButtonText: 'สแกนใหม่'
         }).then(() => {
+
             scanLocked = false;
             initScanner();
+
         });
+
         return;
     }
+
 
     // ==========================================
     // BASIC QR DATA
     // ==========================================
 
-    currentScanData.lotNumber = lotNumber;
-    currentScanData.partNumber = parts[0] || '';
+    currentScanData.lotNumber =
+        lotNumber;
+
+    currentScanData.partNumber =
+        parts[0] || '';
+
 
     // ==========================================
     // QR QTY
-    // WO / WO2 = ช่องที่ 2
-    // RC       = ช่องที่ 5
     // ==========================================
 
     if (qrType === 'RC') {
-        currentScanData.qrQty = parts[4] || '';
+
+        currentScanData.qrQty =
+            parts[4] || '';
+
     } else {
-        currentScanData.qrQty = parts[1] || '';
+
+        currentScanData.qrQty =
+            parts[1] || '';
+
     }
 
-    currentScanData.unit = parts[2] || '';
-    currentScanData.serialNumber = parts[parts.length - 1] || '';
+
+    currentScanData.unit =
+        parts[2] || '';
+
+    currentScanData.serialNumber =
+        parts[parts.length - 1] || '';
+
     currentScanData.unit2 = '';
 
+    currentScanData.balanceQty = '';
+
+
     // ==========================================
-    // DISPLAY BASIC DATA
+    // DISPLAY BASIC DATA ทันที
     // ==========================================
 
-    document.getElementById('display-lot').textContent = lotNumber;
-    document.getElementById('display-part').textContent =
+    document.getElementById(
+        'display-lot'
+    ).textContent = lotNumber;
+
+    document.getElementById(
+        'display-part'
+    ).textContent =
         currentScanData.partNumber;
 
+    // ==========================================
+    // RC / WO UI
+    // ==========================================
+
     const rcUnitDisplay =
-        document.getElementById('rc-unit-display');
+        document.getElementById(
+            'rc-unit-display'
+        );
 
     const unit2Container =
-        document.getElementById('unit2-container');
+        document.getElementById(
+            'unit2-container'
+        );
+
 
     // ==========================================
-    // RC
+    // RC / WO2
     // ==========================================
 
-    if (qrType === 'RC') {
+    if (qrType === 'RC' || qrType === 'WO2') {
+
     rcUnitDisplay.classList.remove('hidden');
+
     unit2Container.classList.remove('hidden');
 
-    // ==========================================
-    // GET UNIT FROM LOCAL PART MASTER CACHE
-    // ==========================================
-    const searchPart = String(
-    currentScanData.partNumber || ''
-).trim();
 
-const masterUnit = findPartUnit(searchPart);
+        // ==========================================
+        // หา UNIT จาก LOCAL CACHE
+        // ==========================================
+
+        const searchPart =
+            String(
+                currentScanData.partNumber || ''
+            ).trim();
+
+
+        const masterUnit =
+            findPartUnit(searchPart);
+
+
+        if (masterUnit) {
+
+            currentScanData.unit =
+                masterUnit;
+
+            document.getElementById(
+                'display-unit'
+            ).textContent =
+                masterUnit;
+
+        } else {
+
+            currentScanData.unit = '';
+
+            document.getElementById(
+                'display-unit'
+            ).textContent =
+                'ไม่พบ Unit';
+
+        }
+
+    } else {
+
+        rcUnitDisplay.classList.add(
+            'hidden'
+        );
+
+        unit2Container.classList.add(
+            'hidden'
+        );
+
+    }
+
+
+    // ==========================================
+    // ⭐ สำคัญ
+    // เปิดหน้า INPUT ทันที
+    // ไม่รอ Balance_Master
+    // ==========================================
+
+    showView(
+        'view-input'
+    );
+
+
+    // ==========================================
+    // FOCUS จำนวนทันที
+    // ==========================================
+
+    setTimeout(() => {
+
+        const qtyInput =
+            document.getElementById(
+                'actual-qty'
+            );
+
+        if (qtyInput) {
+            qtyInput.focus();
+        }
+
+    }, 100);
         
-console.log('TEST PART:', searchPart);
-console.log('TEST CACHE VALUE:', partMasterCache[searchPart]);
-
-const matchedKey = Object.keys(partMasterCache).find(
-    key =>
-        String(key).trim().toLowerCase() ===
-        searchPart.toLowerCase()
-);
-
-console.log('TEST MATCHED KEY:', matchedKey);
-console.log(
-    'TEST MATCHED UNIT:',
-    matchedKey ? partMasterCache[matchedKey] : 'NOT FOUND'
-);
-
-console.log('========== RC PART MASTER CHECK ==========');
-console.log('QR Part Number:', currentScanData.partNumber);
-console.log('Search Part:', searchPart);
-console.log('Found Unit:', masterUnit);
-console.log('==========================================');
-
-if (masterUnit) {
-    currentScanData.unit = masterUnit;
-    document.getElementById('display-unit').textContent = masterUnit;
-} else {
-    currentScanData.unit = '';
-    document.getElementById('display-unit').textContent = 'ไม่พบ Unit';
-}
-
-    // แสดงหน้า Input ทันที
-    showView('view-input');
-
-    setTimeout(() => {
-        document.getElementById('actual-qty').focus();
-    }, 300);
-
-    return;
-}
-
-    // ==========================================
-    // WO / WO2
-    // ==========================================
-
-    rcUnitDisplay.classList.add('hidden');
-    unit2Container.classList.add('hidden');
-
-    showView('view-input');
-
-    setTimeout(() => {
-        document.getElementById('actual-qty').focus();
-    }, 300);
-}
-
+        }
+        
         async function cancelInput() {
             document.getElementById('actual-qty').value = '';
             const unit2Select = document.getElementById('unit2-select');
@@ -2167,337 +2658,77 @@ if (masterUnit) {
         }
 
         async function submitCount() {
+            const actualQty = document.getElementById('actual-qty').value.trim();
+            const unit2Select = document.getElementById('unit2-select');
+            const unit2 = unit2Select ? unit2Select.value : '';
 
-    const actualQty =
-        document.getElementById('actual-qty').value.trim();
+            if (!actualQty) {
+                Swal.fire({ icon: 'warning', title: 'กรุณากรอกจำนวน', text: 'โปรดระบุจำนวนที่ตรวจนับได้จริง', confirmButtonColor: '#3085d6' });
+                return;
+            }
 
-    const unit2Select =
-        document.getElementById('unit2-select');
+            if (/^RC/i.test(currentScanData.lotNumber) && !unit2) {
+                Swal.fire({ icon: 'warning', title: 'กรุณาเลือก Unit2', text: 'สำหรับรายการ RC จำเป็นต้องระบุ Unit2 ก่อนบันทึกข้อมูล', confirmButtonColor: '#3085d6' });
+                return;
+            }
 
-    const unit2 =
-        unit2Select ? unit2Select.value : '';
+            currentScanData.actualQty = actualQty;
+            currentScanData.unit2 = unit2;
 
-    const submitButton =
-        document.getElementById('btn-submit');
+            const payload = {
+                zone: currentSession.zone,
+                location: currentSession.location,
+                responsiblePerson: currentSession.responsiblePerson,
+                partNumber: currentScanData.partNumber,
+                qrQty: currentScanData.qrQty,
+                unit: currentScanData.unit,
+                lotNumber: currentScanData.lotNumber,
+                serialNumber: currentScanData.serialNumber,
+                actualQty: currentScanData.actualQty,
+                unit2: currentScanData.unit2
+            };
+            
+            const loadingOverlay = document.getElementById('loading-overlay');
+            loadingOverlay.classList.remove('hidden');
 
-
-    // ==========================================
-    // CHECK ACTUAL QTY
-    // ==========================================
-
-    if (!actualQty) {
-
-        Swal.fire({
-            icon: 'warning',
-            title: 'กรุณากรอกจำนวน',
-            text: 'โปรดระบุจำนวนที่ตรวจนับได้จริง',
-            confirmButtonColor: '#3085d6'
-        });
-
-        return;
-    }
-
-
-    // ==========================================
-    // CHECK UNIT2 FOR RC
-    // ==========================================
-
-    if (
-        /^RC/i.test(currentScanData.lotNumber) &&
-        !unit2
-    ) {
-
-        Swal.fire({
-            icon: 'warning',
-            title: 'กรุณาเลือก Unit2',
-            text: 'สำหรับรายการ RC จำเป็นต้องระบุ Unit2 ก่อนบันทึกข้อมูล',
-            confirmButtonColor: '#3085d6'
-        });
-
-        return;
-    }
-
-
-    // ==========================================
-    // PREVENT DOUBLE CLICK
-    // ==========================================
-
-    if (
-        submitButton.dataset.saving === 'true'
-    ) {
-        return;
-    }
-
-
-    submitButton.dataset.saving = 'true';
-
-    submitButton.disabled = true;
-
-    submitButton.classList.add(
-        'opacity-60',
-        'cursor-not-allowed'
-    );
-
-
-    // ==========================================
-    // SAVE CURRENT DATA
-    // ==========================================
-
-    currentScanData.actualQty =
-        actualQty;
-
-    currentScanData.unit2 =
-        unit2;
-
-
-    // ==========================================
-    // PAYLOAD
-    // ==========================================
-
-    const payload = {
-
-        zone:
-            currentSession.zone,
-
-        location:
-            currentSession.location,
-
-        responsiblePerson:
-            currentSession.responsiblePerson,
-
-        partNumber:
-            currentScanData.partNumber,
-
-        qrQty:
-            currentScanData.qrQty,
-
-        unit:
-            currentScanData.unit,
-
-        lotNumber:
-            currentScanData.lotNumber,
-
-        serialNumber:
-            currentScanData.serialNumber,
-
-        actualQty:
-            currentScanData.actualQty,
-
-        unit2:
-            currentScanData.unit2
-    };
-
-
-    // ==========================================
-    // LOADING
-    // ==========================================
-
-    const loadingOverlay =
-        document.getElementById(
-            'loading-overlay'
-        );
-
-    loadingOverlay.classList.remove(
-        'hidden'
-    );
-
-
-    try {
-
-        // ======================================
-        // SEND TO GOOGLE APPS SCRIPT
-        // ======================================
-
-        const response =
-            await fetch(
-                WEB_APP_URL,
-                {
+            try {
+                const response = await fetch(WEB_APP_URL, {
                     method: 'POST',
-
-                    body:
-                        new URLSearchParams({
-                            data:
-                                JSON.stringify(
-                                    payload
-                                )
-                        })
-                }
-            );
-
-
-        const responseText =
-            await response.text();
-
-
-        console.log(
-            'GAS RESPONSE:',
-            responseText
-        );
-
-
-        loadingOverlay.classList.add(
-            'hidden'
-        );
-
-
-        // ======================================
-        // PARSE RESPONSE
-        // ======================================
-
-        let result;
-
-        try {
-
-            result =
-                JSON.parse(
-                    responseText
-                );
-
-        } catch (parseError) {
-
-            console.error(
-                'GAS RESPONSE PARSE ERROR:',
-                parseError,
-                responseText
-            );
-
-
-            Swal.fire({
-
-                icon: 'warning',
-
-                title: 'บันทึกข้อมูลแล้ว',
-
-                text:
-                    'ข้อมูลอาจถูกบันทึกแล้ว กรุณาตรวจสอบ Google Sheet',
-
-                confirmButtonText:
-                    'ตกลง'
-
-            });
-
-            return;
-        }
-
-
-        // ======================================
-        // SAVE SUCCESS
-        // ======================================
-
-        if (
-            result.status === 'success'
-        ) {
-
-            Swal.fire({
-
-                icon: 'success',
-
-                title: 'บันทึกสำเร็จ',
-
-                text:
-                    result.message ||
-                    'บันทึกข้อมูลเรียบร้อยแล้ว',
-
-                timer: 1500,
-
-                showConfirmButton: false
-
-            }).then(() => {
-
-                document.getElementById(
-                    'actual-qty'
-                ).value = '';
-
-
-                if (unit2Select) {
-
-                    unit2Select.value = '';
-
-                }
-
-
-                showView(
-                    'view-scanner'
-                );
-
-
-                initScanner();
-
-            });
-
-
-        } else {
-
-            // ==================================
-            // GAS RETURN ERROR
-            // ==================================
-
-            Swal.fire({
-
-                icon: 'error',
-
-                title: 'เกิดข้อผิดพลาด',
-
-                text:
-                    result.message ||
-                    'ไม่สามารถบันทึกข้อมูลได้'
-
-            });
-
-        }
-
-
-    } catch (error) {
-
-        // ======================================
-        // CONNECTION ERROR
-        // ======================================
-
-        loadingOverlay.classList.add(
-            'hidden'
-        );
-
-
-        console.error(
-            'SAVE CONNECTION ERROR:',
-            error
-        );
-
-
-        Swal.fire({
-
-            icon: 'warning',
-
-            title: 'ตรวจสอบผลการบันทึก',
-
-            text:
-                'ระบบอาจบันทึกข้อมูลลง Google Sheet แล้ว กรุณาตรวจสอบก่อนทำรายการซ้ำ',
-
-            confirmButtonText:
-                'ตกลง'
-
-        });
-
-
-    } finally {
-
-        // ======================================
-        // UNLOCK BUTTON
-        // ======================================
-
-        submitButton.dataset.saving =
-            'false';
-
-        submitButton.disabled =
-            false;
-
-        submitButton.classList.remove(
-            'opacity-60',
-            'cursor-not-allowed'
-        );
-
-    }
+                    body: new URLSearchParams({
+                        data: JSON.stringify(payload)
+                    })
+                });
+
+                const result = await response.json();
+                loadingOverlay.classList.add('hidden');
+
+                if (result.status === 'success') {
+                    Swal.fire({
+                        icon: 'success',
+                        title: 'บันทึกสำเร็จ',
+                        text: result.message || 'บันทึกข้อมูลเรียบร้อยแล้ว',
+                        timer: 1500,
+                        showConfirmButton: false
+                    }).then(() => {
+                        document.getElementById('actual-qty').value = '';
+                        if (unit2Select) unit2Select.value = '';
+                        showView('view-scanner');
+                        initScanner();
+                    });
+               } else {
+    Swal.fire({
+        icon: 'error',
+        title: 'ไม่สามารถบันทึกข้อมูลได้',
+        text: result.message || 'Serial Number นี้ไม่สามารถบันทึกได้',
+        confirmButtonText: 'ตกลง',
+        confirmButtonColor: '#2563eb'
+    });
 }
+            } catch (error) {
+                loadingOverlay.classList.add('hidden');
+                Swal.fire({ icon: 'error', title: 'เชื่อมต่อล้มเหลว', text: error.toString() });
+            }
+        }
     </script>
 </body>
 </html>
